@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>INIT Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Animated Background -->
+<div class="bg-animation"></div>
+
+<!-- Navbar -->
+<nav>
+    <h2 class="logo">INIT</h2>
+    <div>
+        <button onclick="openLogin()">Login</button>
+        <button onclick="openSignup()">Sign Up</button>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h1 class="animate-text">Welcome to INIT Event Portal</h1>
+    <p class="animate-text-delay">Innovate • Network • Inspire</p>
+</section>
+
+<!-- INIT Event Section -->
+<section class="init-section">
+    <h2>INIT 2026 Events</h2>
+
+    <div class="event-container">
+
+        <div class="event-card">
+            <h3>Hackathon</h3>
+            <p>24 Hour Coding Challenge</p>
+        </div>
+
+        <div class="event-card">
+            <h3>AI Workshop</h3>
+            <p>Hands-on Artificial Intelligence</p>
+        </div>
+
+        <div class="event-card">
+            <h3>Startup Pitch</h3>
+            <p>Present Your Innovation</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Login Modal -->
+<div class="modal" id="loginModal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2>Login</h2>
+        <input type="email" id="loginEmail" placeholder="Email">
+        <input type="password" id="loginPassword" placeholder="Password">
+        <button onclick="login()">Login</button>
+        <p>No account? <span onclick="switchToSignup()">Sign Up</span></p>
+    </div>
+</div>
+
+<!-- Signup Modal -->
+<div class="modal" id="signupModal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2>Sign Up</h2>
+        <input type="text" id="signupName" placeholder="Full Name">
+        <input type="email" id="signupEmail" placeholder="Email">
+        <input type="password" id="signupPassword" placeholder="Password">
+        <button onclick="signup()">Create Account</button>
+        <p>Already registered? <span onclick="switchToLogin()">Login</span></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
